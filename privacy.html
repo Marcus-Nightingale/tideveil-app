@@ -20,7 +20,22 @@ p{margin:0 0 14px;color:#c6d9dd}
 strong{color:#f6fcfb}
 time{color:#aec0c6;font-size:14px}
 .lead{font-size:21px;color:#d2f8ef;margin-top:30px}
-footer{border-top:1px solid #345057;margin-top:42px;padding-top:24px}
+
+
+.site-footer{margin:0;border-top:1px solid #9be8db30;background:linear-gradient(180deg,#051317 0%,#05161bf5 48%,#05171dba),url(./undertow.jpg) center 52%/cover;color:#b9d1d5;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.foot-inner{width:min(86%,1120px);margin:auto;padding:48px 0 26px}
+.foot-grid{display:grid;grid-template-columns:2.3fr 1fr 1fr;gap:32px;padding-bottom:38px}
+.site-footer a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none;color:#d7e9ec}
+.site-footer a:hover{color:#9ff6df;text-decoration:underline;text-underline-offset:4px}
+.site-footer a:focus-visible{outline:2px solid #9ff6df;outline-offset:3px}
+.site-footer .foot-brand{gap:10px;color:white;font-size:24px;letter-spacing:-.9px;font-weight:650}
+.foot-brand img{width:44px;height:44px}
+.foot-caption{margin-top:8px}
+.foot-group{display:flex;align-items:flex-start;flex-direction:column}
+.foot-group b{color:#95e8d5;font-size:13px;font-weight:600;margin-bottom:8px}
+.foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;border-top:1px solid #ffffff26;padding-top:18px;font-size:13px}
+.foot-base a{gap:5px}
+@media(max-width:620px){.foot-inner{width:88%;padding:34px 0 22px}.foot-grid{grid-template-columns:1fr 1fr;gap:24px 12px;padding-bottom:22px}.foot-grid>div:first-child{grid-column:1/-1}.foot-group a{min-height:40px}.foot-base{gap:4px 18px}}
 </style>
 </head>
 <body>
@@ -43,7 +58,30 @@ footer{border-top:1px solid #345057;margin-top:42px;padding-top:24px}
 <h2>Website and App Store</h2>
 <p>Opening a link takes you to your browser. This site uses GitHub Pages, which <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitors’ IP addresses for security</a>. The site has no advertising or analytics scripts.</p>
 <p>Apple handles App Store purchases and downloads under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. Tideveil does not receive your payment details.</p>
-<footer><a href="./">← Back to Tideveil</a> · <a href="support/">Support</a></footer>
 </main>
+<footer class="site-footer">
+<div class="foot-inner">
+  <div class="foot-grid">
+    <div>
+      <a class="foot-brand" href="./"><img src="./icon.png" width="44" height="44" alt="">Tideveil</a>
+      <div class="foot-caption">Live wallpapers for Mac</div>
+    </div>
+    <div class="foot-group">
+      <b>Tideveil</b>
+      <a href="./">Wallpaper previews</a>
+      <a href="./#features">Features</a>
+    </div>
+    <div class="foot-group">
+      <b>Support</b>
+      <a href="./support/#faq">FAQs</a>
+      <a href="./support/#contact">Contact support</a>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 <a href="https://mnightingale.dev">mnightingale <span aria-hidden="true">↗</span></a></span>
+    <a href="./privacy.html">Privacy policy</a>
+  </div>
+</div>
+</footer>
 </body>
 </html>
