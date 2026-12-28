@@ -11,7 +11,7 @@
 *{box-sizing:border-box}
 html{color-scheme:dark;background:#071419;color:#f6fcfb;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 body,h1,h2,p{margin:0}header{background:linear-gradient(90deg,#04131cf2,#04131c22),linear-gradient(transparent 45%,#071419),url(../undertow.jpg) center 48%/cover}
-.wrap{width:min(88%,1100px);margin:auto}nav,footer,.brand,summary{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{width:min(88%,1100px);margin:auto}nav,.brand,summary{display:flex;align-items:center;justify-content:space-between;gap:12px}
 nav{padding:28px 0 54px;font-size:15px}.brand{font-size:21px;color:white;font-weight:650;letter-spacing:-.7px}nav a{text-decoration:none}
 a{color:#aeefdd;text-underline-offset:4px}a:hover{color:white}
 h1{font-size:clamp(54px,7vw,92px);line-height:1;letter-spacing:-.067em;font-weight:590}
@@ -25,7 +25,7 @@ details p{color:#bfd3d7;margin:0 0 20px}.email{margin:25px 0;color:#bfd3d7}
 section{min-width:0}#contact{background:#0f242b;border:1px solid #ffffff1c;border-radius:24px;padding:clamp(18px,3vw,34px)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 label{display:block;font-weight:550;font-size:14px;margin-bottom:16px;min-width:0}
-small,.note,footer{font-size:13px;color:#b3cacf;font-weight:400}
+small,.note{font-size:13px;color:#b3cacf;font-weight:400}
 input,textarea,select,button{font:inherit;font-size:16px;border-radius:11px}
 input,textarea,select{display:block;font-weight:400;width:100%;min-width:0;margin-top:6px;background:#08191f;color:white;border:1px solid #38515a;padding:11px}
 textarea{resize:vertical;min-height:132px}::placeholder{color:#8ca7af}
@@ -33,10 +33,25 @@ button{border:0;background:#a4f4df;color:#092222;font-weight:650;padding:12px 23
 button:disabled{opacity:.55;cursor:wait}button:hover:enabled{background:white}
 :focus-visible{outline:3px solid #91ffee;outline-offset:4px}
 #check{margin:14px 0}#status:not(:empty){margin-top:13px;color:#b6f6e4}#status.error{color:#ffc2a5}
-footer{border-top:1px solid #ffffff1e;padding:25px 0 44px;margin-top:54px;flex-wrap:wrap}
+
 [hidden]{display:none!important}
 @media(max-width:800px){main{grid-template-columns:1fr;gap:16px}nav{padding:20px 0 44px}header p{padding-bottom:35px}.wrap{width:90%}}
 @media(max-width:520px){.grid{grid-template-columns:1fr;gap:0}.brand{font-size:18px;gap:6px}nav{font-size:14px}header p{font-size:17px}}
+
+.site-footer{margin:56px 0 0;border-top:1px solid #9be8db30;background:linear-gradient(180deg,#051317 0%,#05161bf5 48%,#05171dba),url(../undertow.jpg) center 52%/cover;color:#b9d1d5;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.foot-inner{width:min(86%,1120px);margin:auto;padding:48px 0 26px}
+.foot-grid{display:grid;grid-template-columns:2.3fr 1fr 1fr;gap:32px;padding-bottom:38px}
+.site-footer a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none;color:#d7e9ec}
+.site-footer a:hover{color:#9ff6df;text-decoration:underline;text-underline-offset:4px}
+.site-footer a:focus-visible{outline:2px solid #9ff6df;outline-offset:3px}
+.site-footer .foot-brand{gap:10px;color:white;font-size:24px;letter-spacing:-.9px;font-weight:650}
+.foot-brand img{width:44px;height:44px}
+.foot-caption{margin-top:8px}
+.foot-group{display:flex;align-items:flex-start;flex-direction:column}
+.foot-group b{color:#95e8d5;font-size:13px;font-weight:600;margin-bottom:8px}
+.foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;border-top:1px solid #ffffff26;padding-top:18px;font-size:13px}
+.foot-base a{gap:5px}
+@media(max-width:620px){.foot-inner{width:88%;padding:34px 0 22px}.foot-grid{grid-template-columns:1fr 1fr;gap:24px 12px;padding-bottom:22px}.foot-grid>div:first-child{grid-column:1/-1}.foot-group a{min-height:40px}.foot-base{gap:4px 18px}}
 </style>
 </head>
 <body>
@@ -79,7 +94,30 @@ footer{border-top:1px solid #ffffff1e;padding:25px 0 44px;margin-top:54px;flex-w
 <p id="status" role="status" aria-live="polite"></p>
 </section>
 </main>
-<div class="wrap"><footer><a href="../">← Back to Tideveil</a><a href="../privacy.html">Privacy policy</a></footer></div>
+<footer class="site-footer">
+<div class="foot-inner">
+  <div class="foot-grid">
+    <div>
+      <a class="foot-brand" href="../"><img src="../icon.png" width="44" height="44" alt="">Tideveil</a>
+      <div class="foot-caption">Live wallpapers for Mac</div>
+    </div>
+    <div class="foot-group">
+      <b>Tideveil</b>
+      <a href="../">Wallpaper previews</a>
+      <a href="../#features">Features</a>
+    </div>
+    <div class="foot-group">
+      <b>Support</b>
+      <a href="../support/#faq">FAQs</a>
+      <a href="../support/#contact">Contact support</a>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 <a href="https://mnightingale.dev">mnightingale <span aria-hidden="true">↗</span></a></span>
+    <a href="../privacy.html">Privacy policy</a>
+  </div>
+</div>
+</footer>
 <script type="module" src="support.js"></script>
 </body>
 </html>
