@@ -3,6 +3,7 @@ const endpoint = 'https://tideveil-support.marcusnightingale-1.workers.dev/suppo
 const sitekey = '0x4AAAAAAHGefPwNw9W8jGNS';
 const form = document.querySelector('#support');
 const button = form.querySelector('button');
+const sendLabel = button.textContent;
 const status = document.querySelector('#status');
 const fallback = document.querySelector('#fallback');
 let token = '', busy = false, widget;
@@ -10,7 +11,10 @@ function report(text, error = false) {
   status.textContent = text;
   status.classList.toggle('error', error);
 }
-function sync() { button.disabled = busy || !token; }
+function sync() {
+  button.disabled = busy || !token;
+  button.textContent = busy ? 'Sending…' : sendLabel;
+}
 function failCheck() {
   token = '';
   sync();
@@ -47,7 +51,7 @@ form.addEventListener('submit', async event => {
   }
   busy = true;
   sync();
-  report('Sending…');
+  report('');
   try {
     const response = await fetch(endpoint, {
       method:'POST', headers:{'Content-Type':'application/json'}, credentials:'omit',
